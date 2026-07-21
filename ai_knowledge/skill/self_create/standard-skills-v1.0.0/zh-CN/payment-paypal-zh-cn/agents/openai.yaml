@@ -1,0 +1,4 @@
+interface:
+  display_name: "PayPal"
+  short_description: "PayPal Checkout、Orders API、请款、退款与 Webhook"
+  default_prompt: "使用 $payment-paypal-zh-cn 设计或审查此 PayPal 集成。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uni-app 三端构建与签名"
+  short_description: "检查并指导 Android、iOS 与 HarmonyOS 打包签名"
+  default_prompt: "使用 $uniapp-build-sign-zh-cn 对当前 uni-app 项目执行三端构建预检。"

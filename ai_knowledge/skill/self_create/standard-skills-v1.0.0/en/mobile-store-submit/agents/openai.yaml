@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Store Submission"
+  short_description: "Prepare Apple, Google, and major China store submission materials"
+  default_prompt: "Use $mobile-store-submit to prepare app-store submission checklists for this app."

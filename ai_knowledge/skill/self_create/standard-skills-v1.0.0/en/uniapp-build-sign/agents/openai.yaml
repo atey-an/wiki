@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uni-app Build and Sign"
+  short_description: "Check Android, iOS, and HarmonyOS packaging and signing"
+  default_prompt: "Use $uniapp-build-sign to run a three-platform build preflight for this uni-app project."

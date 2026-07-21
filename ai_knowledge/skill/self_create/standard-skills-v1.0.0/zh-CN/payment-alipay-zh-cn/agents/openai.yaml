@@ -1,0 +1,4 @@
+interface:
+  display_name: "支付宝支付"
+  short_description: "支付宝集成、签名、回调、退款与对账"
+  default_prompt: "使用 $payment-alipay-zh-cn 设计或审查此支付宝集成。"

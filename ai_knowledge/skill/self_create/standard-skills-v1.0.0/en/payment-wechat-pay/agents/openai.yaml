@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat Pay"
+  short_description: "WeChat Pay integration, callbacks, refunds, and reconciliation"
+  default_prompt: "Use $payment-wechat-pay to design or review this WeChat Pay integration."

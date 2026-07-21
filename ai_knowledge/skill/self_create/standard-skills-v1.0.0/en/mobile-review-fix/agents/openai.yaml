@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Review Rejection Fix"
+  short_description: "Classify review rejections and prepare evidence-based remediation"
+  default_prompt: "Use $mobile-review-fix to analyze this app review rejection and prepare a remediation plan."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Card Acquiring"
+  short_description: "Bank card acquiring, 3-D Secure, PCI scope, refunds, disputes"
+  default_prompt: "Use $payment-card-acquiring to design or review this card payment flow."

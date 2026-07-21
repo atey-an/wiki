@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Privacy Audit"
+  short_description: "Check source, permissions, SDKs, artifacts, and privacy disclosures"
+  default_prompt: "Use $mobile-privacy-audit to audit privacy and permission consistency in this mobile project."

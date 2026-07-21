@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uni-app 发布总控"
+  short_description: "统筹 Android、iOS、HarmonyOS 构建、隐私审计、商店上架与驳回整改"
+  default_prompt: "使用 $uniapp-release-zh-cn 检查当前 uni-app 项目的发布状态并给出下一步。"

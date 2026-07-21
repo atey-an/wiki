@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Pay"
+  short_description: "Apple Pay 令牌化、商户验证与 PSP 处理"
+  default_prompt: "使用 $payment-apple-pay-zh-cn 设计或审查此 Apple Pay 集成。"

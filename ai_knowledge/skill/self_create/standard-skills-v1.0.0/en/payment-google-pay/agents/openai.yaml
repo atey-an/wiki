@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Pay"
+  short_description: "Google Pay tokenization, gateway processing, refunds"
+  default_prompt: "Use $payment-google-pay to design or review this Google Pay integration."

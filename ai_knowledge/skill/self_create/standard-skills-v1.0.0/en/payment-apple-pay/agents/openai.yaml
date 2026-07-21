@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Pay"
+  short_description: "Apple Pay tokenization, merchant validation, PSP processing"
+  default_prompt: "Use $payment-apple-pay to design or review this Apple Pay integration."

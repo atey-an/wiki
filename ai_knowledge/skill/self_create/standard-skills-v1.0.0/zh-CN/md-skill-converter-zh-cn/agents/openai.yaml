@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown Skill 转换器"
+  short_description: "将纯 Markdown Skill 文档转换为可调用的 Codex Skill"
+  default_prompt: "使用 $md-skill-converter-zh-cn 将此纯 Markdown Skill 转换为标准 Codex Skill。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UnionPay"
+  short_description: "UnionPay and Cloud QuickPass integration and reconciliation"
+  default_prompt: "Use $payment-unionpay to design or review this UnionPay integration."

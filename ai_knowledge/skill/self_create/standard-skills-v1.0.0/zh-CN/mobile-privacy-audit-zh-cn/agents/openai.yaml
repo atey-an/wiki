@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动应用隐私审计"
+  short_description: "核对源码、权限、SDK、安装包与隐私披露一致性风险"
+  default_prompt: "使用 $mobile-privacy-audit-zh-cn 审计当前移动项目的权限和隐私披露一致性。"

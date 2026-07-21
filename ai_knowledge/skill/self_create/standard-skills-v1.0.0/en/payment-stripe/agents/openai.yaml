@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stripe"
+  short_description: "Stripe Checkout, PaymentIntents, Billing, refunds, webhooks"
+  default_prompt: "Use $payment-stripe to design or review this Stripe integration."

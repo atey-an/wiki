@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bank Transfer"
+  short_description: "Bank transfer, offline remittance, matching, reconciliation"
+  default_prompt: "Use $payment-bank-transfer to design or review this bank transfer flow."

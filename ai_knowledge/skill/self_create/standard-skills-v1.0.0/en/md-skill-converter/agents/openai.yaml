@@ -1,0 +1,4 @@
+interface:
+  display_name: "MD Skill Converter"
+  short_description: "Convert pure Markdown skill docs into callable Codex skills"
+  default_prompt: "Use $md-skill-converter to convert this pure Markdown skill into a standard Codex skill."

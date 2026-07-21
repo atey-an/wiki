@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alipay"
+  short_description: "Alipay integration, signing, callbacks, refunds, and reconciliation"
+  default_prompt: "Use $payment-alipay to design or review this Alipay integration."

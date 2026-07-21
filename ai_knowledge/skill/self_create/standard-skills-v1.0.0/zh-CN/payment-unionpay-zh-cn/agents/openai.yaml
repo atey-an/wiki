@@ -1,0 +1,4 @@
+interface:
+  display_name: "银联支付"
+  short_description: "银联与云闪付集成及对账"
+  default_prompt: "使用 $payment-unionpay-zh-cn 设计或审查此银联支付集成。"

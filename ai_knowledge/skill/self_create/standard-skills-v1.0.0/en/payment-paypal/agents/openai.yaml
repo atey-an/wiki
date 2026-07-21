@@ -1,0 +1,4 @@
+interface:
+  display_name: "PayPal"
+  short_description: "PayPal Checkout, Orders API, capture, refunds, webhooks"
+  default_prompt: "Use $payment-paypal to design or review this PayPal integration."

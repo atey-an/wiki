@@ -1,0 +1,4 @@
+interface:
+  display_name: "Payment Aggregator"
+  short_description: "Aggregator payment providers, routing, split settlement"
+  default_prompt: "Use $payment-aggregator to design or review this aggregator payment integration."

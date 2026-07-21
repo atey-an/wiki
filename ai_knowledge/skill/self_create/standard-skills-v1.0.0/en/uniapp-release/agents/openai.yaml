@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uni-app Release Coordinator"
+  short_description: "Coordinate builds, privacy, store submission, and rejection remediation"
+  default_prompt: "Use $uniapp-release to check this uni-app project's release state and determine the next step."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "银行转账"
+  short_description: "银行转账、线下汇款、应收匹配与对账"
+  default_prompt: "使用 $payment-bank-transfer-zh-cn 设计或审查此银行转账流程。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stripe"
+  short_description: "Stripe Checkout、PaymentIntents、Billing、退款与 Webhook"
+  default_prompt: "使用 $payment-stripe-zh-cn 设计或审查此 Stripe 集成。"
